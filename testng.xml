@@ -5,9 +5,10 @@
     <test name="HomePageTests">
 
         <classes>
-<!--            <class name="tests.HomePageTest"/>-->
-<!--            <class name="tests.RegistrationTest"/>-->
+            <!--            <class name="tests.HomePageTest"/>-->
+            <!--            <class name="tests.RegistrationTest"/>-->
             <class name="tests.TestEnterAccountInformation"/>
+            <class name="tests.ValidLoginTest"/>
 
         </classes>
 

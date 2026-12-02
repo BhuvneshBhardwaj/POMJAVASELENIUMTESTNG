@@ -1,7 +1,9 @@
 package org.selenium.pages;
 
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import org.selenium.utils.ConfigReader;
 
 public class EnterAccountInformation extends BasePage {
 
@@ -31,7 +33,7 @@ public class EnterAccountInformation extends BasePage {
         registration.clickSignupLogin();
         registration.submitSignupDetails();
         actionUtils.SelectRadioButton(title);
-        actionUtils.enterText(password, "test");
+        actionUtils.enterText(password, ConfigReader.getProperty("password"));
         actionUtils.SelectDropdownByValue(dobdate, "31");
         actionUtils.SelectDropdownByValue(dobmonths, "12");
         actionUtils.SelectDropdownByValue(dobyear, "2000");
