@@ -7,8 +7,9 @@
         <classes>
             <!--            <class name="tests.HomePageTest"/>-->
             <!--            <class name="tests.RegistrationTest"/>-->
-            <class name="tests.TestEnterAccountInformation"/>
-            <class name="tests.ValidLoginTest"/>
+            <!--<class name="tests.TestEnterAccountInformation"/>
+            <class name="tests.ValidLoginTest"/>-->
+            <class name="tests.InvalidLoginTest"/>
 
         </classes>
 
