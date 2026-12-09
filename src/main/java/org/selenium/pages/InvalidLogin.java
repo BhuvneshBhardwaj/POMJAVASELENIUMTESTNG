@@ -15,10 +15,10 @@ public class InvalidLogin extends BasePage {
         super(driver);
     }
 
-    String wrongEmail = ConfigReader.getProperty("email");
+    String wrongEmail = ConfigReader.getProperty("wrongEmail");
     String rightPassword = ConfigReader.getProperty("password");
     String wrongPassword = ConfigReader.getProperty("wrongPassword");
-    String rightEmail = ConfigReader.getProperty("rightEmail");
+    String rightEmail = ConfigReader.getProperty("email");
 
     public void loginWithWrongEmail() {
         actionUtils.enterText(emailField, wrongEmail);

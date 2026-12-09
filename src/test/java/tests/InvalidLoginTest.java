@@ -14,6 +14,7 @@ public class InvalidLoginTest extends BaseTest {
         homePage.clickSignupLogin();
         InvalidLogin invalidLogin = new InvalidLogin(driver);
         invalidLogin.loginWithWrongEmail();
+      
         assert invalidLogin.checkForErrorMessage() : "Error message not displayed for wrong email";
         invalidLogin.loginWithWrongPassword();
         assert invalidLogin.checkForErrorMessage() : "Error message not displayed for wrong password";
